@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import LanguageToggle from "@/components/LanguageToggle";
 import { getContent } from "@/lib/content";
+import { CV_URL } from "@/lib/site";
 
 export default function Navbar() {
   const { lang } = useLanguage();
@@ -75,7 +76,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/cv.pdf"
+            href={CV_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="text-sm text-[#e8e4dd] border border-line px-3.5 py-1.5 hover:border-accent hover:text-accent transition-colors"
@@ -134,7 +135,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/cv.pdf"
+            href={CV_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="text-sm text-[#e8e4dd] border border-line px-3.5 py-2 text-center hover:border-accent transition-colors"
