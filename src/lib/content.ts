@@ -60,8 +60,8 @@ export function getContent(lang: Lang) {
       ),
       p1em: L("resolver problemas reales", "solve real problems"),
       p1b: L(
-        ", no por seguir una moda. Desde 2024 trabajo en el sector seguros, donde un dato mal tratado no es un bug menor: rompe informes y acaba costando dinero.",
-        ", not follow a trend. Since 2024 I've worked in the insurance sector, where a mishandled record isn't a minor bug: it breaks reports and ends up costing money."
+        ", no por seguir una moda. Desde 2024 he trabajado sobre todo en el sector seguros, donde un dato mal tratado no es un bug menor: rompe informes y acaba costando dinero.",
+        ", not follow a trend. Since 2024 I've worked mostly in the insurance sector, where a mishandled record isn't a minor bug: it breaks reports and ends up costing money."
       ),
       p2a: L("Mi terreno es el ", "My home turf is the "),
       p2accent: L("backend en Java", "Java backend"),
@@ -367,8 +367,8 @@ export function getContent(lang: Lang) {
           title: "Anthropic",
           org: "2026",
           detail: L(
-            "Building with the Claude API · MCP: Introduction y Advanced Topics · Claude Code in Action · Claude Platform 101",
-            "Building with the Claude API · MCP: Introduction and Advanced Topics · Claude Code in Action · Claude Platform 101"
+            "Building with the Claude API · MCP: Introduction / Advanced Topics · Claude Code in Action · Claude Platform 101",
+            "Building with the Claude API · MCP: Introduction / Advanced Topics · Claude Code in Action · Claude Platform 101"
           ),
         },
         {
@@ -477,11 +477,11 @@ export function getContent(lang: Lang) {
           heading: L("El reto", "The challenge"),
           body: L(
             [
-              "Depender en cada visita de una API externa que no controlo significaba heredar sus límites de peticiones, sus caídas y sus cambios de formato. Además, la lógica de negocio importante —el simulador— estaba en el navegador, sin tests y difícil de evolucionar.",
+              "Depender en cada visita de una API externa que no controlo significaba heredar sus límites de peticiones, sus caídas y sus cambios de formato. Además, la lógica de negocio importante —el simulador— estaba en el navegador, atada al front y difícil de evolucionar.",
               "El objetivo era mover los datos y la lógica a un backend propio: ingerir los datos una vez, guardarlos de forma consistente y servirlos con una API estable, sin perder ninguna funcionalidad del front.",
             ],
             [
-              "Depending on an external API I don't control on every visit meant inheriting its rate limits, outages and format changes. On top of that, the important business logic —the simulator— ran in the browser, untested and hard to evolve.",
+              "Depending on an external API I don't control on every visit meant inheriting its rate limits, outages and format changes. On top of that, the important business logic —the simulator— ran in the browser, tied to the front end and hard to evolve.",
               "The goal was to move data and logic into my own backend: ingest the data once, store it consistently and serve it through a stable API, without losing any front-end functionality.",
             ]
           ),
@@ -496,14 +496,14 @@ export function getContent(lang: Lang) {
             [
               "API REST versionada de clasificaciones, resultados, circuitos y estrategias, con errores en formato ProblemDetail, documentación en Swagger y caché HTTP por temporada.",
               "Ingesta programada desde la API de Jolpica con paginación, control de ritmo y reintentos con backoff ante respuestas 429 y 5xx. Cada temporada se escribe en una sola transacción, de forma idempotente: repetir la ingesta no duplica datos.",
-              "Simulador de estrategias portado de TypeScript a Java: combina stints legales de 2 y 3 paradas, modela la degradación por compuesto y fase, y es determinista con semilla, así que se puede testear.",
+              "Simulador de estrategias portado de TypeScript a Java: combina estrategias válidas de 2 y 3 stints (1 o 2 paradas), modela la degradación por compuesto y fase, y es determinista con semilla, así que se puede testear.",
               "Esquema gestionado con Flyway y Docker Compose para levantar todo el entorno en local.",
               "26 tests de backend (JUnit, Testcontainers con un Postgres real y WireMock para la API externa) y 51 en el front, con CI en GitHub Actions para ambos y despliegue continuo en Render y Netlify.",
             ],
             [
               "A versioned REST API for standings, results, circuits and strategies, with ProblemDetail errors, Swagger documentation and per-season HTTP caching.",
               "Scheduled ingestion from the Jolpica API with pagination, rate control and retries with backoff on 429 and 5xx responses. Each season is written in a single transaction, idempotently: re-running the ingestion never duplicates data.",
-              "A strategy simulator ported from TypeScript to Java: it combines legal 2- and 3-stop stints, models degradation by compound and phase, and is deterministic with a seed, so it's testable.",
+              "A strategy simulator ported from TypeScript to Java: it combines valid 2- and 3-stint strategies (1 or 2 stops), models degradation by compound and phase, and is deterministic with a seed, so it's testable.",
               "Schema managed with Flyway, and Docker Compose to spin up the whole environment locally.",
               "26 backend tests (JUnit, Testcontainers with a real Postgres and WireMock for the external API) and 51 on the front end, with CI on GitHub Actions for both and continuous deployment to Render and Netlify.",
             ]
@@ -795,8 +795,8 @@ export function getContent(lang: Lang) {
     },
 
     footer: L(
-      "Construido a mano con Next.js & Tailwind",
-      "Built by hand with Next.js & Tailwind"
+      "Hecho con Next.js y Tailwind",
+      "Made with Next.js and Tailwind"
     ),
   };
 }
