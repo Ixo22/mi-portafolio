@@ -147,6 +147,9 @@ export default function F1nalLapCaseStudy() {
                   </li>
                 ))}
               </ul>
+              <p className="text-[#cfc9bf] leading-[1.8] mt-5">
+                {s.architecture.closing}
+              </p>
             </section>
           </Reveal>
 

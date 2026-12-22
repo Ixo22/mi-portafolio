@@ -26,8 +26,8 @@ export function getContent(lang: Lang) {
       h1accent: L("Java", "Java"),
       h1b: L(".", "."),
       intro: L(
-        "Ingeniero informático con experiencia desde 2024 en el sector seguros con Java, SQL y APIs REST. Vengo del lado de las pruebas, así que escribo código pensando en cómo se va a romper. Por mi cuenta tengo en producción un backend en Spring Boot con PostgreSQL.",
-        "Computer engineer working in the insurance sector since 2024 with Java, SQL and REST APIs. I come from the testing side, so I write code thinking about how it's going to break. On my own, I run a Spring Boot backend with PostgreSQL in production."
+        "Ingeniero informático. En MetLife amplié una aplicación Java que envía correos a clientes: clases nuevas, SQL, validaciones y datos que llegaban de un AS/400. Por mi cuenta tengo en producción F1nalLap, con backend en Spring Boot y PostgreSQL y front en Angular.",
+        "Computer engineer. At MetLife I extended a Java application that sends emails to customers: new classes, SQL, validation rules and data coming from an AS/400. On my own, I run F1nalLap in production, with a Spring Boot and PostgreSQL backend and an Angular front end."
       ),
       cta: L("Hablemos", "Let's talk"),
       scroll: L("Sigue leyendo", "Keep reading"),
@@ -66,12 +66,12 @@ export function getContent(lang: Lang) {
       p2a: L("Mi terreno es el ", "My home turf is the "),
       p2accent: L("backend en Java", "Java backend"),
       p2b: L(
-        ". En MetLife he modificado lógica de negocio en Java, pruebo APIs REST antes de cada pase a producción y monté desde cero la monitorización sintética de dos aplicaciones con Elastic y Playwright. En NFQ trabajé con SQL en un Golden Record de siniestros, y en KNAPP depuré en Java el software de un almacén automatizado en Graz, Austria, durante su puesta en marcha.",
-        ". At MetLife I've modified business logic in Java, I test REST APIs before every production release, and I built synthetic monitoring for two applications from scratch with Elastic and Playwright. At NFQ I worked with SQL on a claims Golden Record, and at KNAPP I debugged, in Java, the control software of an automated warehouse in Graz, Austria, during its commissioning."
+        ". En MetLife amplié una aplicación que envía correos a clientes. Parece sencillo hasta que los datos vienen de un AS/400: hubo que normalizarlos, crear clases, preparar el SQL y validar cada campo sin romper los envíos. En NFQ trabajé con SQL Server, Python y Docker para unificar los siniestros de una gran aseguradora. Y en KNAPP adapté scripts en Python para los robots de un almacén automatizado en Graz, Austria.",
+        ". At MetLife I extended an application that sends emails to customers. It sounds simple until the data comes from an AS/400: I had to normalise it, write new classes, prepare the SQL and validate every field without breaking the mailings. At NFQ I worked with SQL Server, Python and Docker to unify a major insurer's claims. And at KNAPP I adapted Python scripts for the robots of an automated warehouse in Graz, Austria."
       ),
       p3: L(
-        "Vengo del lado de las pruebas, y eso se nota en cómo programo: pienso primero en cómo se va a romper. Fuera del trabajo, F1nalLap es mi banco de pruebas: un backend en Spring Boot con PostgreSQL, tests contra una base de datos real y CI, desplegado en producción. Busco un puesto backend a tiempo completo.",
-        "I come from the testing side, and it shows in how I code: I think first about how it's going to break. Outside work, F1nalLap is my testbed: a Spring Boot backend with PostgreSQL, tests against a real database and CI, deployed to production. I'm looking for a full-time backend role."
+        "F1nalLap es mi proyecto más completo. Empezó como TFG en Angular y hoy tiene backend propio en Java 21 y Spring Boot, con PostgreSQL, tests y despliegue continuo. Programo con Claude Code a diario, pero el diseño y la revisión son cosa mía. Busco un puesto backend o full stack donde desarrollar a tiempo completo.",
+        "F1nalLap is my most complete project. It started as my final degree project in Angular and now has its own Java 21 and Spring Boot backend, with PostgreSQL, tests and continuous deployment. I code with Claude Code every day, but the design and the review are mine. I'm looking for a backend or full stack role where I can develop full time."
       ),
       signature: "— Alberto García Alcolado",
       facts: [
@@ -91,24 +91,24 @@ export function getContent(lang: Lang) {
           n: "01",
           title: L("La calidad del dato, antes que nada", "Data quality, above all"),
           body: L(
-            "En seguros, un registro duplicado o mal modelado no es un bug menor: rompe el reporting, falsea el riesgo y puede salir caro en una auditoría. Por eso participé en diseñar una estrategia Golden Record.",
-            "In insurance, a duplicated or badly modelled record isn't a minor bug: it breaks reporting, distorts risk and can get expensive in an audit. That's why I helped design a Golden Record strategy."
+            "En seguros, un registro duplicado o mal modelado no es un bug menor. En NFQ escribí consultas en SQL Server y scripts en Python para cruzar tablas, detectar duplicados y limpiarlas hasta unificar los siniestros en un Golden Record.",
+            "In insurance, a duplicated or badly modelled record isn't a minor bug. At NFQ I wrote SQL Server queries and Python scripts to cross-check tables, detect duplicates and clean them up, unifying the claims into a Golden Record."
           ),
         },
         {
           n: "02",
-          title: L("Pienso en cómo se va a romper", "I think about how it will break"),
+          title: L("El código va con sus tests", "Code ships with its tests"),
           body: L(
-            "Vengo de las pruebas: antes de cada pase a producción valido contratos, campos, reglas de negocio y casos de error de las APIs. En mis proyectos, los tests van contra un PostgreSQL real con Testcontainers y las APIs externas se simulan con WireMock.",
-            "I come from testing: before every production release I validate API contracts, fields, business rules and error cases. In my own projects, tests run against a real PostgreSQL with Testcontainers and external APIs are mocked with WireMock."
+            "El backend de F1nalLap se prueba contra un PostgreSQL real con Testcontainers, y la API externa se simula con WireMock, errores incluidos. Son 26 tests en el back y 51 en el front, con CI en GitHub Actions.",
+            "F1nalLap's backend is tested against a real PostgreSQL with Testcontainers, and the external API is mocked with WireMock, errors included. That's 26 tests on the back end and 51 on the front end, with CI on GitHub Actions."
           ),
         },
         {
           n: "03",
-          title: L("Mido lo que despliego", "I measure what I ship"),
+          title: L("Automatizo lo repetitivo", "I automate the repetitive parts"),
           body: L(
-            "Monté desde cero monitores de disponibilidad y monitores multistep en Playwright que reproducen el login de dos aplicaciones, con alertas en Elastic Observability. Ya han detectado caídas reales antes de que llegara el primer ticket.",
-            "I built availability monitors and multistep Playwright monitors from scratch that replay the login of two applications, with alerts in Elastic Observability. They've already caught real outages before the first ticket came in."
+            "En MetLife programé en JavaScript una extracción estimada en más de un día de trabajo: quedó en unas 2 horas. También escribí monitores con Playwright que reproducen el login de dos webs y ya han detectado caídas reales.",
+            "At MetLife I wrote a JavaScript data extraction estimated at over a day of work and got it down to about 2 hours. I also wrote Playwright monitors that replay the login of two web applications and have already caught real outages."
           ),
         },
         {
@@ -128,106 +128,114 @@ export function getContent(lang: Lang) {
       items: [
         {
           company: "MetLife",
-          role: L(
-            "Desarrollador de TI · APIs, observabilidad y Product Owner",
-            "IT Developer · APIs, observability and Product Owner"
-          ),
-          period: L("Sep 2024 – Presente", "Sep 2024 – Present"),
+          role: L("Desarrollador de TI", "IT Developer"),
+          period: L("Feb 2026 – Presente", "Feb 2026 – Present"),
           location: "Madrid",
           current: true,
-          lead: L(
-            "Aplicaciones corporativas del sector seguros: APIs REST, observabilidad y producto.",
-            "Corporate insurance applications: REST APIs, observability and product."
-          ),
           points: [
             L(
-              "Monté desde cero la monitorización de dos aplicaciones web con Elastic Observability: monitores de disponibilidad y monitores multistep en Playwright que reproducen el login. Ya han detectado caídas reales.",
-              "Built monitoring for two web applications from scratch with Elastic Observability: availability monitors and multistep Playwright monitors that replay the login. They've already caught real outages."
+              "Añadí campos nuevos a la aplicación Java de correos a clientes y endurecí las reglas de validación de los existentes, con GitHub Copilot como apoyo.",
+              "Added new fields to the Java application that sends emails to customers and tightened the validation rules on the existing ones, with GitHub Copilot as support."
             ),
             L(
-              "Pruebo y valido 3 APIs REST con Bruno (contratos, campos, reglas de negocio y casos de error) y la integración backend–frontend de extremo a extremo antes de cada pase a producción.",
-              "I test and validate 3 REST APIs with Bruno (contracts, fields, business rules and error cases) and the end-to-end backend–frontend integration before every production release."
+              "Programé en JavaScript con Playwright monitores que reproducen el login de dos webs, con alertas en Elastic. Ya han detectado caídas reales.",
+              "Wrote JavaScript monitors with Playwright that replicate the login of two web applications, with alerts in Elastic. They have already caught real outages."
             ),
             L(
-              "Referente técnico en la implantación de una nueva API: resuelvo dudas entre equipos y verifico que lo entregado cumple lo acordado.",
-              "Technical point of contact for the rollout of a new API: I resolve questions between teams and verify that what's delivered matches what was agreed."
+              "En la implantación de una nueva API REST escribí scripts de prueba, indiqué los cambios necesarios y resolví dudas técnicas entre equipos.",
+              "For the rollout of a new REST API, wrote test scripts, pointed out the changes needed and resolved technical questions between teams."
             ),
             L(
-              "Product Owner de una aplicación que consume APIs REST: coordino al equipo, traslado requisitos del usuario final y priorizo el backlog en Azure DevOps (Scrum).",
-              "Product Owner of an application that consumes REST APIs: I coordinate the team, translate end-user requirements and prioritize the backlog in Azure DevOps (Scrum)."
-            ),
-            L(
-              "En prácticas (sep 2024 – jul 2025): modifiqué lógica de negocio en aplicaciones internas en Java 8/11 con Maven, automaticé con JavaScript una extracción de datos estimada en más de un día y la resolví en unas 2 horas, y monté dashboards en Power BI sobre SQL Server.",
-              "As an intern (Sep 2024 – Jul 2025): modified business logic in internal Java 8/11 applications with Maven, automated with JavaScript a data extraction estimated at over a day and finished it in about 2 hours, and built Power BI dashboards on SQL Server."
+              "Product Owner de una aplicación front, con el backlog en Azure DevOps (Scrum).",
+              "Product Owner of a front-end application, with the backlog in Azure DevOps (Scrum)."
             ),
           ],
-          stack: ["Java", "APIs REST", "Bruno", "Playwright", "Elastic Observability", "SQL Server", "Azure DevOps"],
-          metrics: [
-            {
-              value: 3,
-              label: L("APIs REST que valido antes de cada pase a producción", "REST APIs I validate before every production release"),
-            },
-            {
-              value: 2,
-              label: L("aplicaciones con monitorización sintética en Playwright y Elastic", "applications with synthetic monitoring in Playwright and Elastic"),
-            },
-            {
-              value: 2,
-              prefix: "~",
-              suffix: " h",
-              label: L("para automatizar una extracción estimada en más de un día", "to automate a data extraction estimated at over a day"),
-            },
-          ] as Metric[],
-          sub: L(
-            "Empecé como desarrollador de aplicaciones Java en prácticas (sep 2024) y pasé a Desarrollador de TI en feb 2026.",
-            "Started as a Java application developer intern (Sep 2024) and moved to IT Developer in Feb 2026."
-          ),
+          stack: ["Java", "JavaScript", "Playwright", "Elastic", "GitHub Copilot", "Azure DevOps"],
+          metrics: null as Metric[] | null,
         },
         {
           company: "NFQ Advisory",
           role: L("Associate · Ingeniería de datos (SQL)", "Associate · Data engineering (SQL)"),
-          period: L("Oct 2025 – Feb 2026", "Oct 2025 – Feb 2026"),
+          period: "Oct 2025 – Feb 2026",
           location: "Madrid",
           current: false,
-          lead: L(
-            "Proyecto de datos para una de las principales aseguradoras de España.",
-            "A data project for one of Spain's leading insurers."
-          ),
           points: [
             L(
-              "Participé en la implantación de una estrategia de Golden Record para unificar varias tablas de siniestros en una única fuente fiable.",
-              "Took part in implementing a Golden Record strategy to unify several claims tables into a single reliable source."
+              "Desarrollé en SQL Server las consultas de extracción y transformación para unificar los siniestros de una gran aseguradora en un Golden Record.",
+              "Developed the SQL Server extraction and transformation queries that unify a major insurer's claims into a Golden Record."
             ),
             L(
-              "Consultas SQL complejas sobre SQL Server para localizar, extraer y transformar datos; colaboración en la arquitectura de datos y las reglas de negocio.",
-              "Complex SQL queries on SQL Server to locate, extract and transform data; collaborated on the data architecture and business rules."
+              "Hice ingeniería inversa de tablas desordenadas, con muchos campos vacíos, y escribí scripts en Python para filtrarlas, cruzarlas, detectar duplicados y limpiarlas.",
+              "Reverse-engineered messy tables with many empty fields, and wrote Python scripts to filter and cross-check them, detect duplicates and clean them up."
+            ),
+            L(
+              "Usé Docker para aislar parte de los procesos del proyecto.",
+              "Used Docker to isolate part of the project's processes."
+            ),
+            L(
+              "Volví a MetLife cuando me llamó el CIO, mi antiguo jefe.",
+              "I returned to MetLife when its CIO, my former manager, called me."
             ),
           ],
-          stack: ["SQL Server", "SQL", "Golden Record"],
-          sub: null as string | null,
+          stack: ["SQL Server", "SQL", "Python", "Docker"],
+          metrics: null as Metric[] | null,
         },
         {
           company: "KNAPP",
-          role: L("Software Commissioning Engineer", "Software Commissioning Engineer"),
+          role: "Software Commissioning Engineer",
           period: L("Ago 2025 – Sep 2025", "Aug 2025 – Sep 2025"),
-          location: L("Graz, Austria", "Graz, Austria"),
+          location: "Graz, Austria",
           current: false,
-          lead: L(
-            "Puesta en marcha in situ del software de control de un almacén automatizado.",
-            "On-site commissioning of the control software for an automated warehouse."
-          ),
           points: [
             L(
-              "Debugging en Java de incidencias en procesos críticos durante la puesta en marcha en producción.",
-              "Debugged issues in critical processes in Java during the production commissioning."
+              "Adapté y configuré scripts en Python para la gestión de los robots de un almacén automatizado, ajustándolos a su distribución: niveles, filas, columnas y ascensores.",
+              "Adapted and configured Python scripts that manage the robots of an automated warehouse, adjusting them to its layout: levels, rows, columns and lifts."
             ),
             L(
-              "Consultas SQL escritas en el momento para localizar contenedores y elevadores en tiempo real; procesos y logs en Linux; ajuste de configuración en Java y Python; Git.",
-              "Ad-hoc SQL queries to locate containers and lifts in real time; processes and logs on Linux; configuration tuning in Java and Python; Git."
+              "Trabajé a diario en Linux (procesos y logs) y con SQL para localizar contenedores y ascensores en tiempo real.",
+              "Worked daily on Linux (processes and logs) and with SQL to locate containers and lifts in real time."
+            ),
+            L(
+              "Revisé código Java durante la puesta en marcha, con Git como control de versiones.",
+              "Reviewed Java code during commissioning, with Git for version control."
             ),
           ],
-          stack: ["Java", "SQL", "Linux", "Python", "Git"],
-          sub: null as string | null,
+          stack: ["Python", "SQL", "Linux", "Java", "Git"],
+          metrics: null as Metric[] | null,
+        },
+        {
+          company: "MetLife",
+          role: L("Desarrollador de aplicaciones Java (prácticas)", "Java Application Developer (internship)"),
+          period: "Sep 2024 – Jul 2025",
+          location: "Madrid",
+          current: false,
+          points: [
+            L(
+              "Amplié una aplicación Java 8/11 (Maven) de envío de correos a clientes con campos como teléfono y email, creando clases y extendiendo otras.",
+              "Extended a Java 8/11 (Maven) application that sends emails to customers with fields such as phone and email, creating new classes and extending others."
+            ),
+            L(
+              "Normalicé datos procedentes de AS/400 (COBOL) para que llegaran completos y legibles, y escribí las consultas SQL que alimentaban los nuevos campos.",
+              "Normalised data coming from AS/400 (COBOL) so it arrived complete and readable, and wrote the SQL queries that fed the new fields."
+            ),
+            L(
+              "Programé en Java las reglas de validación de formato de teléfonos y correos.",
+              "Wrote the Java format validation rules for phone numbers and email addresses."
+            ),
+            L(
+              "Automaticé con JavaScript (web scraping) una extracción estimada en más de un día de trabajo: quedó en unas 2 horas.",
+              "Automated with JavaScript (web scraping) a data extraction estimated at over a day of work, bringing it down to about 2 hours."
+            ),
+          ],
+          stack: ["Java 8/11", "Maven", "SQL", "JavaScript"],
+          metrics: [
+            {
+              value: 2,
+              prefix: "~",
+              suffix: " h",
+              label: L("tarda ahora una extracción estimada en más de un día", "is what a data extraction estimated at over a day takes now"),
+            },
+          ] as Metric[],
         },
       ],
     },
@@ -323,15 +331,15 @@ export function getContent(lang: Lang) {
         },
         {
           group: L("Backend", "Backend"),
-          items: ["Spring Boot", "Spring Data JPA", "APIs REST", "Maven", "Flyway"],
+          items: ["Spring Boot", "Spring Data JPA", L("APIs REST", "REST APIs"), "Swagger", "Maven", "Flyway"],
         },
         {
           group: L("Datos", "Data"),
-          items: ["PostgreSQL", "SQL Server", "MySQL", "MongoDB", "Elasticsearch"],
+          items: ["PostgreSQL", "SQL Server", "Oracle", "MySQL", "MongoDB"],
         },
         {
-          group: L("Testing y observabilidad", "Testing & observability"),
-          items: ["JUnit", "Testcontainers", "WireMock", "Playwright", "Bruno", "Elastic Observability"],
+          group: L("Testing y calidad", "Testing & quality"),
+          items: ["JUnit", "Testcontainers", "WireMock", "Jasmine/Karma", "Playwright", "SonarQube"],
         },
         {
           group: L("DevOps y metodología", "DevOps & methodology"),
@@ -339,7 +347,7 @@ export function getContent(lang: Lang) {
         },
         {
           group: L("Frontend e IA", "Frontend & AI"),
-          items: ["Angular", "Next.js · React", "APIs de LLMs (Claude, OpenAI)", "RAG · MCP"],
+          items: ["Angular", "Next.js · React", L("APIs de LLMs (Claude, OpenAI)", "LLM APIs (Claude, OpenAI)"), "RAG · MCP"],
         },
       ],
     },
@@ -358,7 +366,10 @@ export function getContent(lang: Lang) {
         {
           title: "Anthropic",
           org: "2026",
-          detail: "Building with the Claude API · MCP: Introduction y Advanced Topics · Claude Code in Action · Claude Platform 101",
+          detail: L(
+            "Building with the Claude API · MCP: Introduction y Advanced Topics · Claude Code in Action · Claude Platform 101",
+            "Building with the Claude API · MCP: Introduction and Advanced Topics · Claude Code in Action · Claude Platform 101"
+          ),
         },
         {
           title: "OpenAI",
@@ -377,8 +388,8 @@ export function getContent(lang: Lang) {
       eyebrow: L("Contacto", "Contact"),
       heading: L("Hablemos.", "Let's talk."),
       intro: L(
-        "Busco un puesto backend a tiempo completo con Java y Spring Boot. Si tienes una vacante o un proyecto en el que encaje, escríbeme — respondo siempre.",
-        "I'm looking for a full-time backend role with Java and Spring Boot. If you have an opening or a project where I'd fit, reach out — I always reply."
+        "Busco un puesto de desarrollo backend o full stack con Java. Si tienes una vacante o un proyecto en el que encaje, escríbeme. Respondo siempre.",
+        "I'm looking for a backend or full stack development role with Java. If you have an opening or a project where I'd fit, reach out. I always reply."
       ),
       linkedinBtn: L("Conecta en LinkedIn", "Connect on LinkedIn"),
       labels: {
@@ -496,6 +507,10 @@ export function getContent(lang: Lang) {
               "Schema managed with Flyway, and Docker Compose to spin up the whole environment locally.",
               "26 backend tests (JUnit, Testcontainers with a real Postgres and WireMock for the external API) and 51 on the front end, with CI on GitHub Actions for both and continuous deployment to Render and Netlify.",
             ]
+          ),
+          closing: L(
+            "El backend lo construí con Claude Code como asistente: la arquitectura es mía y revisé cada cambio.",
+            "I built the backend with Claude Code as an assistant: the architecture is mine and I reviewed every change."
           ),
         },
         challenges: {

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Alberto García Alcolado · Backend Developer Java & Spring Boot",
   description:
-    "Portfolio de Alberto García Alcolado — Backend Developer Java con experiencia en APIs REST, SQL y observabilidad en el sector seguros, y un backend propio en Spring Boot y PostgreSQL en producción. Madrid.",
+    "Portfolio de Alberto García Alcolado, desarrollador backend Java en Madrid. Experiencia con Java y SQL en el sector seguros, y una app propia en producción con Spring Boot, PostgreSQL y Angular.",
   keywords: [
     "Backend Developer",
     "Java",

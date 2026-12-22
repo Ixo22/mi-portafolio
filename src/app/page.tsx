@@ -252,7 +252,7 @@ export default function Home() {
 
           <Timeline>
             {c.experience.items.map((exp, i) => (
-              <Reveal key={exp.company} delay={i * 80} className="relative">
+              <Reveal key={`${exp.company}-${exp.period}`} delay={i * 80} className="relative">
                 <span
                   className="timeline-dot absolute -left-8 md:-left-10 top-[2.9rem] w-[11px] h-[11px] md:w-[15px] md:h-[15px] rounded-full border border-line bg-background"
                   aria-hidden="true"
@@ -279,9 +279,6 @@ export default function Home() {
                   </div>
 
                   <div className="md:col-span-8">
-                    <p className="text-[#e8e4dd] mb-4 leading-relaxed">
-                      {exp.lead}
-                    </p>
                     <ul className="space-y-3 mb-5">
                       {exp.points.map((point, j) => (
                         <li
@@ -294,9 +291,6 @@ export default function Home() {
                       ))}
                     </ul>
                     {exp.metrics && <Metrics items={exp.metrics} />}
-                    {exp.sub && (
-                      <p className="text-faint text-sm italic mb-4">{exp.sub}</p>
-                    )}
                     <div className="flex flex-wrap gap-x-4 gap-y-1.5">
                       {exp.stack.map((tech) => (
                         <span key={tech} className="text-xs font-mono text-faint">
