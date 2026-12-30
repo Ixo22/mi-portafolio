@@ -26,8 +26,8 @@ export function getContent(lang: Lang) {
       h1accent: L("Java", "Java"),
       h1b: L(".", "."),
       intro: L(
-        "Ingeniero informático. En MetLife amplié una aplicación Java que envía correos a clientes: clases nuevas, SQL, validaciones y datos que llegaban de un AS/400. Por mi cuenta tengo en producción F1nalLap, con backend en Spring Boot y PostgreSQL y front en Angular.",
-        "Computer engineer. At MetLife I extended a Java application that sends emails to customers: new classes, SQL, validation rules and data coming from an AS/400. On my own, I run F1nalLap in production, with a Spring Boot and PostgreSQL backend and an Angular front end."
+        "Ingeniero informático. En MetLife programé en Java la lógica de validación de una aplicación que envía correos a clientes, con datos que llegan de un AS/400. Por mi cuenta tengo en producción F1nalLap, con backend en Spring Boot y PostgreSQL y front en Angular.",
+        "Computer engineer. At MetLife I wrote the Java validation logic for an application that sends emails to customers, with data coming from an AS/400. On my own, I run F1nalLap in production, with a Spring Boot and PostgreSQL backend and an Angular front end."
       ),
       cta: L("Hablemos", "Let's talk"),
       scroll: L("Sigue leyendo", "Keep reading"),
@@ -66,8 +66,8 @@ export function getContent(lang: Lang) {
       p2a: L("Mi terreno es el ", "My home turf is the "),
       p2accent: L("backend en Java", "Java backend"),
       p2b: L(
-        ". En MetLife amplié una aplicación que envía correos a clientes. Parece sencillo hasta que los datos vienen de un AS/400: hubo que normalizarlos, crear clases, preparar el SQL y validar cada campo sin romper los envíos. En NFQ trabajé con SQL Server, Python y Docker para unificar los siniestros de una gran aseguradora. Y en KNAPP adapté scripts en Python para los robots de un almacén automatizado en Graz, Austria.",
-        ". At MetLife I extended an application that sends emails to customers. It sounds simple until the data comes from an AS/400: I had to normalise it, write new classes, prepare the SQL and validate every field without breaking the mailings. At NFQ I worked with SQL Server, Python and Docker to unify a major insurer's claims. And at KNAPP I adapted Python scripts for the robots of an automated warehouse in Graz, Austria."
+        ". En MetLife programé la lógica de validación de una aplicación que envía correos a clientes. Parece sencillo hasta que los datos vienen de un AS/400 y cada campo llega a su manera: rehíce métodos que ya existían y añadí otros nuevos para que todo saliera completo y con el formato correcto. En NFQ trabajé con SQL Server, Python y Docker para unificar los siniestros de una gran aseguradora. Y en KNAPP adapté scripts en Python para los robots de un almacén automatizado en Graz, Austria.",
+        ". At MetLife I wrote the validation logic for an application that sends emails to customers. It sounds simple until the data comes from an AS/400 and every field arrives in its own way: I reworked existing methods and added new ones so everything came out complete and correctly formatted. At NFQ I worked with SQL Server, Python and Docker to unify a major insurer's claims. And at KNAPP I adapted Python scripts for the robots of an automated warehouse in Graz, Austria."
       ),
       p3: L(
         "F1nalLap es mi proyecto más completo. Empezó como TFG en Angular y hoy tiene backend propio en Java 21 y Spring Boot, con PostgreSQL, tests y despliegue continuo. Programo con Claude Code a diario, pero el diseño y la revisión son cosa mía. Busco un puesto backend o full stack donde desarrollar a tiempo completo.",
@@ -134,16 +134,16 @@ export function getContent(lang: Lang) {
           current: true,
           points: [
             L(
-              "Añadí campos nuevos a la aplicación Java de correos a clientes y endurecí las reglas de validación de los existentes, con GitHub Copilot como apoyo.",
-              "Added new fields to the Java application that sends emails to customers and tightened the validation rules on the existing ones, with GitHub Copilot as support."
+              "Programé en Java la lógica de validación de una aplicación que envía correos a clientes: teléfonos, emails y el resto de campos.",
+              "Wrote the Java validation logic for an application that sends emails to customers: phone numbers, email addresses and all other fields."
             ),
             L(
-              "Programé en JavaScript con Playwright monitores que reproducen el login de dos webs, con alertas en Elastic. Ya han detectado caídas reales.",
-              "Wrote JavaScript monitors with Playwright that replicate the login of two web applications, with alerts in Elastic. They have already caught real outages."
+              "Rehíce métodos que ya existían y añadí otros nuevos para que los datos que llegan de AS/400 (COBOL) salgan completos y con el formato correcto.",
+              "Reworked existing methods and added new ones so that data coming from AS/400 (COBOL) comes out complete and correctly formatted."
             ),
             L(
-              "En la implantación de una nueva API REST escribí scripts de prueba, indiqué los cambios necesarios y resolví dudas técnicas entre equipos.",
-              "For the rollout of a new REST API, wrote test scripts, pointed out the changes needed and resolved technical questions between teams."
+              "Automaticé en JavaScript la comprobación del login de dos webs, con avisos en Elastic. Ya ha detectado caídas reales.",
+              "Automated login checks for two web applications in JavaScript, with alerts in Elastic. They have already caught real outages."
             ),
             L(
               "Product Owner de una aplicación front, con el backlog en Azure DevOps (Scrum).",
@@ -171,10 +171,6 @@ export function getContent(lang: Lang) {
             L(
               "Usé Docker para aislar parte de los procesos del proyecto.",
               "Used Docker to isolate part of the project's processes."
-            ),
-            L(
-              "Volví a MetLife cuando me llamó el CIO, mi antiguo jefe.",
-              "I returned to MetLife when its CIO, my former manager, called me."
             ),
           ],
           stack: ["SQL Server", "SQL", "Python", "Docker"],
@@ -205,29 +201,25 @@ export function getContent(lang: Lang) {
         },
         {
           company: "MetLife",
-          role: L("Desarrollador de aplicaciones Java (prácticas)", "Java Application Developer (internship)"),
+          role: L("Prácticas en desarrollo de TI (Java y Power BI)", "IT Development Intern (Java and Power BI)"),
           period: "Sep 2024 – Jul 2025",
           location: "Madrid",
           current: false,
           points: [
             L(
-              "Amplié una aplicación Java 8/11 (Maven) de envío de correos a clientes con campos como teléfono y email, creando clases y extendiendo otras.",
-              "Extended a Java 8/11 (Maven) application that sends emails to customers with fields such as phone and email, creating new classes and extending others."
-            ),
-            L(
-              "Normalicé datos procedentes de AS/400 (COBOL) para que llegaran completos y legibles, y escribí las consultas SQL que alimentaban los nuevos campos.",
-              "Normalised data coming from AS/400 (COBOL) so it arrived complete and readable, and wrote the SQL queries that fed the new fields."
-            ),
-            L(
-              "Programé en Java las reglas de validación de formato de teléfonos y correos.",
-              "Wrote the Java format validation rules for phone numbers and email addresses."
+              "Añadí campos nuevos, con datos procedentes de AS/400, a una aplicación Java 8/11 (Maven) de correos a clientes.",
+              "Added new fields, with data coming from AS/400, to a Java 8/11 (Maven) application that sends emails to customers."
             ),
             L(
               "Automaticé con JavaScript (web scraping) una extracción estimada en más de un día de trabajo: quedó en unas 2 horas.",
               "Automated with JavaScript (web scraping) a data extraction estimated at over a day of work, bringing it down to about 2 hours."
             ),
+            L(
+              "Creé dashboards en Power BI con fórmulas DAX sobre consultas SQL.",
+              "Built Power BI dashboards with DAX formulas on top of SQL queries."
+            ),
           ],
-          stack: ["Java 8/11", "Maven", "SQL", "JavaScript"],
+          stack: ["Java 8/11", "Maven", "SQL", "JavaScript", "Power BI"],
           metrics: [
             {
               value: 2,
